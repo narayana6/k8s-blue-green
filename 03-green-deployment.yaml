@@ -28,4 +28,4 @@ spec:
     spec:
       containers:
       - name: nginx-green
-        image: docker pull bns17/rollouts:green
+        image: bns17/rollouts:green
